@@ -1,0 +1,17 @@
+{
+  "name": "server-integration-mongodb-cia1",
+  "version": "1.0.0",
+  "private": true,
+  "description": "CIA-1 practical programs for JSON, XML and Fetch API",
+  "scripts": {
+    "q1": "node q1-create-json-object.js",
+    "q2": "node q2-access-json-properties.js",
+    "q3": "node q3-json-parse.js",
+    "q4": "node q4-json-stringify.js",
+    "q6": "node q6-fetch-user-name.js",
+    "q7": "node q7-fetch-user-phone.js",
+    "q8": "node q8-display-multiple-users.js",
+    "q9": "node q9-fetch-company-info.js",
+    "q10": "node q10-fetch-error-handling.js"
+  }
+}
